@@ -1,0 +1,14 @@
+pyodbc   
+apscheduler
+# openai
+fastapi
+uvicorn
+sqlalchemy
+pyodbc
+# openai
+# python-dotenv
+sqlalchemy
+fastapi
+uvicorn
+# ollama
+celery redis
